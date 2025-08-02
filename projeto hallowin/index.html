@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Projeto Hallowin</title>
+<style>
+.img-container {
+  position: relative;
+  width: 300px;
+  height: 200px;
+}
+
+.img-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: opacity 0.3s ease;
+}
+
+.img-container img.top {
+  opacity: 1;
+}
+
+.img-container:hover img.top {
+  opacity: 0;
+}
+</style>
+</head>
+<body>
+<center>
+        <h1>Bem vindo a pagina!</h1>
+    </center>
+<h4>Cuidado ao explorar, nem tudo é oque parece...</h4>
+
+<div class="img-container">
+  <img src="dragao terror.jpg" class="bottom" width="800px" lang="150px" alt="Imagem ao passar o mouse">
+  <img src="dragão fofo.jpg" class="top" width="800px" lang="600px" alt="Imagem padrão">
+</div>
+
+
+</body>
+</html>
